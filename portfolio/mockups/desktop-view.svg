@@ -1,0 +1,13 @@
+<svg width="2560" height="1440" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="2560" height="1440" fill="#f5f5f5"/>
+  <rect x="380" y="220" width="1800" height="1000" fill="url(#grad2)" rx="20"/>
+  <rect x="420" y="260" width="1720" height="920" fill="white" rx="10"/>
+  <text x="1280" y="650" font-family="Arial, sans-serif" font-size="48" fill="#333" text-anchor="middle" font-weight="bold">Desktop Mockup</text>
+  <text x="1280" y="750" font-family="Arial, sans-serif" font-size="24" fill="#666" text-anchor="middle">Professional mockup placeholder</text>
+</svg>
